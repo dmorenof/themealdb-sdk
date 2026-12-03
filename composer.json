@@ -1,0 +1,49 @@
+{
+    "name": "dmorenof/themealdb-sdk",
+    "description": "Unofficial PHP SDK for TheMealDB: search meals, look them up, random meals, categories and filters. Generated from a recorded browser session (HAR).",
+    "type": "library",
+    "license": "MIT",
+    "homepage": "https://github.com/dmorenof/themealdb-sdk",
+    "keywords": [
+        "sdk",
+        "api-client",
+        "php",
+        "har",
+        "sdk-runtime",
+        "themealdb",
+        "recipes",
+        "har"
+    ],
+    "authors": [
+        {
+            "name": "David Moreno Falero",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "dmorenof/sdk-runtime": "^1.14.1",
+        "php": "^8.4"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^11.5",
+        "phpstan/phpstan": "^2.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "TheMealDbSDK\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "SdkTests\\": "Tests/"
+        }
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {}
+    },
+    "scripts": {
+        "test": "phpunit -c phpunit.xml",
+        "analyse": "phpstan analyse --no-progress --memory-limit=-1"
+    }
+}
