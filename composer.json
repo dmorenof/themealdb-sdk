@@ -1,9 +1,9 @@
 {
-    "name": "dmorenof/themealdb-sdk",
+    "name": "sdk-generator/themealdb-sdk",
     "description": "Unofficial PHP SDK for TheMealDB: search meals, look them up, random meals, categories and filters. Generated from a recorded browser session (HAR).",
     "type": "library",
     "license": "MIT",
-    "homepage": "https://github.com/dmorenof/themealdb-sdk",
+    "homepage": "https://github.com/sdk-generator/themealdb-sdk",
     "keywords": [
         "sdk",
         "api-client",
@@ -21,8 +21,11 @@
         }
     ],
     "require": {
-        "dmorenof/sdk-runtime": "^1.14.1",
+        "sdk-generator/sdk-runtime": "^1.15.0",
         "php": "^8.4"
+    },
+    "replace": {
+        "dmorenof/themealdb-sdk": "self.version"
     },
     "require-dev": {
         "phpunit/phpunit": "^11.5",
