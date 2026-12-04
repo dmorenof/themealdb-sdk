@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace TheMealDbSDK\GetParams;
 
-final class ListResource extends \Dmorenof\SdkRuntime\DTO
+final class ListResource extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

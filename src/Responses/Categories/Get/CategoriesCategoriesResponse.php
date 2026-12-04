@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace TheMealDbSDK\Responses\Categories\Get;
 
-final class CategoriesCategoriesResponse extends \Dmorenof\SdkRuntime\DTO
+final class CategoriesCategoriesResponse extends \SDKGenerator\Runtime\DTO
 {
     public string $idCategory;
     public string $strCategory;
