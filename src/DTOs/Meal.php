@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace TheMealDbSDK\DTOs;
 
-final class Meal extends \Dmorenof\SdkRuntime\DTO
+final class Meal extends \SDKGenerator\Runtime\DTO
 {
     public ?string $dateModified;
     public string $idMeal;
